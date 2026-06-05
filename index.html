@@ -3,44 +3,280 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
+    <title>M. Naufal Adnansyah | AI Engineer & Full Stack Developer</title>
+    <meta name="description" content="Personal portfolio of M. Naufal Adnansyah, AI Engineer and Full Stack Developer specializing in intelligent systems and robust web applications.">
+    <!-- CSS Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>My Portfolio</h1>
-    <p>Web Developer | Student</p>
-</header>
+    <!-- Floating Navigation Bar -->
+    <header>
+        <nav id="navbar">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-code"></i> Naufal<span>.dev</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-btn" id="menu-toggle" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
 
-<nav>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-</nav>
+    <!-- Hero Section -->
+    <section id="home" class="reveal active">
+        <div class="hero-content">
+            <span class="hero-subtitle">Welcome to my space</span>
+            <h1 class="hero-title">Hi, I'm <span class="gradient-text">M. Naufal Adnansyah</span></h1>
+            <div class="hero-typing">
+                <span>I build&nbsp;</span>
+                <span class="typed-text" id="typed-text"></span>
+            </div>
+            <p class="hero-description">
+                A dedicated AI Engineer and Full Stack Developer. I design and build highly optimized machine learning models, secure backend APIs, and interactive modern web applications.
+            </p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">Let's Connect <i class="fa-solid fa-paper-plane"></i></a>
+                <a href="#projects" class="btn btn-outline">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="hero-image-wrapper">
+            <div class="hero-image-glow"></div>
+            <img src="profile.png" alt="M. Naufal Adnansyah" class="hero-image">
+        </div>
+    </section>
 
-<section id="about">
-    <h2>About Me</h2>
-    <img src="profile.png" alt="Profile Picture" width="200">
-    <p>Hello! I am a web development student learning HTML, CSS, and JavaScript.</p>
-</section>
+    <!-- About Section -->
+    <section id="about" class="reveal">
+        <div class="glass-panel">
+            <div class="section-title-wrapper">
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-details">
+                <h3>Crafting Intelligent & Secure Web Solutions</h3>
+                <p class="about-text">
+                    I am a student and a developer driven by creating impactful technology. My journey started with clean web interfaces and quickly expanded into complex system architectures, secure APIs, and neural network training.
+                </p>
+                <p class="about-text">
+                    Whether training deep learning models or creating clean front-ends, my focus is always on optimization, performance, and solid security practices.
+                </p>
+                <div class="about-stats">
+                    <div class="stat-card">
+                        <span class="stat-num" data-val="2">0</span>
+                        <span class="stat-label">Years Coding</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num" data-val="15">0</span>
+                        <span class="stat-label">Projects Built</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num" data-val="5">0</span>
+                        <span class="stat-label">Models Trained</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-<section id="projects">
-    <h2>Projects</h2>
-    <ul>
-        <li>Portfolio Website</li>
-        <li>Library Management System</li>
-        <li>Budget Tracker</li>
-    </ul>
-</section>
+    <!-- Skills Section -->
+    <section id="skills" class="reveal">
+        <h2 class="section-title">Skills & Technologies</h2>
+        <div class="skills-grid">
+            
+            <!-- AI & Machine Learning -->
+            <div class="glass-panel skills-category">
+                <h3><i class="fa-solid fa-brain"></i> AI & Data Science</h3>
+                <div class="skill-list">
+                    <div class="skill-tag"><i class="fa-brands fa-python" style="color: #3776AB;"></i> Python</div>
+                    <div class="skill-tag"><i class="fa-solid fa-diagram-project" style="color: #EE4C2C;"></i> PyTorch</div>
+                    <div class="skill-tag"><i class="fa-solid fa-gears" style="color: #FF6F00;"></i> TensorFlow</div>
+                    <div class="skill-tag"><i class="fa-solid fa-chart-line" style="color: #1565C0;"></i> Data Science</div>
+                    <div class="skill-tag"><i class="fa-solid fa-robot" style="color: #00897B;"></i> Machine Learning</div>
+                </div>
+            </div>
 
-<section id="contact">
-    <h2>Contact</h2>
-    <button onclick="showMessage()">Click Me</button>
-    <p id="message"></p>
-</section>
+            <!-- Frontend Development -->
+            <div class="glass-panel skills-category">
+                <h3><i class="fa-solid fa-laptop-code"></i> Frontend Stack</h3>
+                <div class="skill-list">
+                    <div class="skill-tag"><i class="fa-brands fa-html5" style="color: #E34F26;"></i> HTML5</div>
+                    <div class="skill-tag"><i class="fa-brands fa-css3-alt" style="color: #1572B6;"></i> CSS3</div>
+                    <div class="skill-tag"><i class="fa-brands fa-square-js" style="color: #F7DF1E;"></i> JavaScript</div>
+                    <div class="skill-tag"><i class="fa-brands fa-react" style="color: #61DAFB;"></i> React.js</div>
+                    <div class="skill-tag"><i class="fa-brands fa-sass" style="color: #CC6699;"></i> Sass / SCSS</div>
+                </div>
+            </div>
 
-<script src="script.js"></script>
+            <!-- Backend & Security -->
+            <div class="glass-panel skills-category">
+                <h3><i class="fa-solid fa-server"></i> Backend & Security</h3>
+                <div class="skill-list">
+                    <div class="skill-tag"><i class="fa-brands fa-node-js" style="color: #339933;"></i> Node.js</div>
+                    <div class="skill-tag"><i class="fa-solid fa-shield-halved" style="color: #00B0FF;"></i> Secure APIs</div>
+                    <div class="skill-tag"><i class="fa-solid fa-database" style="color: #47A248;"></i> MongoDB / SQL</div>
+                    <div class="skill-tag"><i class="fa-solid fa-key" style="color: #FFD600;"></i> OAuth & JWT</div>
+                </div>
+            </div>
 
+            <!-- Tools & DevOps -->
+            <div class="glass-panel skills-category">
+                <h3><i class="fa-solid fa-toolbox"></i> Tools & Platform</h3>
+                <div class="skill-list">
+                    <div class="skill-tag"><i class="fa-brands fa-git-alt" style="color: #F05032;"></i> Git & GitHub</div>
+                    <div class="skill-tag"><i class="fa-brands fa-docker" style="color: #2496ED;"></i> Docker</div>
+                    <div class="skill-tag"><i class="fa-solid fa-terminal" style="color: #4CAF50;"></i> CLI / Bash</div>
+                    <div class="skill-tag"><i class="fa-solid fa-cloud" style="color: #FF9900;"></i> AWS / Cloud</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="reveal">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+            
+            <!-- Project 1: SafeVault API -->
+            <div class="glass-panel project-card">
+                <div class="project-icon-box">
+                    <i class="fa-solid fa-vault"></i>
+                </div>
+                <h3>SafeVault API</h3>
+                <p>A highly secure and encrypted credential vault API using SHA-256 hashing, JWT authentication, and AES encryption to secure sensitive credentials and private keys.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Express</span>
+                    <span class="tech-tag">JWT</span>
+                    <span class="tech-tag">Bcrypt</span>
+                </div>
+                <a href="https://github.com/adnanaufal/SafeVault" target="_blank" class="project-link">
+                    Explore Code <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+
+            <!-- Project 2: NeuralVision AI -->
+            <div class="glass-panel project-card">
+                <div class="project-icon-box">
+                    <i class="fa-solid fa-eye"></i>
+                </div>
+                <h3>NeuralVision Classifier</h3>
+                <p>An intelligent computer vision system implementing a Convolutional Neural Network (CNN) in PyTorch, allowing real-time object classification via WebSockets.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">PyTorch</span>
+                    <span class="tech-tag">Flask</span>
+                    <span class="tech-tag">OpenCV</span>
+                </div>
+                <a href="#" class="project-link">
+                    Explore Code <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+
+            <!-- Project 3: DevSync Collaboration -->
+            <div class="glass-panel project-card">
+                <div class="project-icon-box">
+                    <i class="fa-solid fa-users-viewfinder"></i>
+                </div>
+                <h3>DevSync Platform</h3>
+                <p>A real-time collaborative workspace for developers, featuring synchronized document editing, live chat rooms, and a virtual integrated sandbox.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">React.js</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Socket.io</span>
+                    <span class="tech-tag">MongoDB</span>
+                </div>
+                <a href="#" class="project-link">
+                    Explore Code <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="reveal">
+        <div class="contact-info">
+            <div class="contact-header">
+                <h2>Let's Collaborate</h2>
+                <p>Have an interesting project, an opportunity, or just want to chat about AI and Web Dev? Send me a message!</p>
+            </div>
+            
+            <div class="contact-methods">
+                
+                <div class="contact-method">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <p>naufa.work@outlook.com</p>
+                    </div>
+                </div>
+
+                <div class="contact-method">
+                    <div class="contact-icon">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Location</h4>
+                        <p>Indonesia</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/adnanaufal" target="_blank" class="social-icon" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://linkedin.com/in/adnanaufal" target="_blank" class="social-icon" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-icon" aria-label="Twitter">
+                    <i class="fa-brands fa-twitter"></i>
+                </a>
+            </div>
+        </div>
+
+        <div class="glass-panel">
+            <form class="contact-form" id="contact-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" required placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" required placeholder="Project Proposal">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" required placeholder="Hi Naufal, I'd like to talk about..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                    Send Message <i class="fa-solid fa-paper-plane"></i>
+                </button>
+                <p id="form-status" class="form-status"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 M. Naufal Adnansyah. Built with passion &amp; clean code.</p>
+    </footer>
+
+    <!-- JavaScript Bundle -->
+    <script src="script.js"></script>
 </body>
 </html>
